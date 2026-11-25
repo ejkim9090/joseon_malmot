@@ -1,0 +1,8 @@
+{
+  "name": "말투서원 — 삼색 말투 번역소",
+  "description": "표준어 문장을 구수한 경상도 사투리, 조선시대 왕/대감님 사극 톤, 조선시대 주막 백성 톤 세 가지로 동시에 번역해 주는 한지 감성 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

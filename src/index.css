@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Gowun Batang", "Batang", Georgia, serif;
+  --font-sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #f4ede1;
+    color: #231e18;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Subtle traditional Korean Hanji mulberry paper fiber grain */
+.hanji-surface {
+  background-color: #f4ede1;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(255, 252, 245, 0.72) 0%, transparent 45%),
+    radial-gradient(circle at 82% 84%, rgba(226, 213, 191, 0.45) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='hanjiNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.15'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23hanjiNoise)' opacity='0.055'/%3E%3C/svg%3E");
+}
+
+.hanji-card {
+  background-color: #fbf8f1;
+  background-image: linear-gradient(180deg, rgba(255, 253, 248, 0.85) 0%, rgba(248, 242, 231, 0.75) 100%);
+  box-shadow: 0 1px 2px rgba(45, 36, 25, 0.04), 0 8px 24px -16px rgba(45, 36, 25, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
